@@ -1,0 +1,2 @@
+MUSE-DOT-33-WRITE-20261230
+Synthetic write-tool test.
